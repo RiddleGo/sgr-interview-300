@@ -54,7 +54,10 @@
 
 ### 单页复习页 `study.html`
 
-根目录 **[study.html](./study.html)** 由 **`build_study_html.py`** 聚合全库 Markdown：侧栏目录、搜索、随机跳题，便于离线复习。改文后执行：
+- **本地**：[study.html](./study.html)。
+- **在线（网页渲染）**：[**https://riddlego.github.io/sgr-interview-300/study.html**](https://riddlego.github.io/sgr-interview-300/study.html)（**勿用** `raw.githubusercontent.com` / **Raw**。）
+
+由 **`build_study_html.py`** 聚合全库 Markdown。改文后执行：
 
 ```bash
 pip install markdown
