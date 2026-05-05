@@ -52,6 +52,17 @@
 - 每篇文章含 **完整讲解 + 面试要点 + 记忆要点**，便于掌握与复习。
 - 建议搭配 [300 题漫游指南](./300题漫游指南.md) 按主题线通读后再精刷。
 
+### 单页复习页 `study.html`
+
+根目录 **[study.html](./study.html)** 由 **`build_study_html.py`** 聚合全库 Markdown：侧栏目录、搜索、随机跳题，便于离线复习。改文后执行：
+
+```bash
+pip install markdown
+python build_study_html.py
+```
+
+展示文案见 **`study_html_meta.txt`**（三行：主标题、副标题、可选浏览器标题）。
+
 ---
 
 *共 300 题，覆盖搜广推算法与工程全栈。*
